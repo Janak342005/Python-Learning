@@ -7,5 +7,5 @@ c = a
 a = b
 b = c
 
-print(b)
 print(a)
+print(b)

@@ -1,6 +1,6 @@
 # Take money then count the lowest denomination to reach it using 500, 200, 100, 50, 20, 10 , 5, 2, 1
 
-amount_received = int(input("Enter the amount you received from customer:- "))
+amount_received = float(input("Enter the amount you received from customer:- "))
 
 
 available_denominations = [500, 200, 100, 50, 20, 10, 5, 2, 1]
